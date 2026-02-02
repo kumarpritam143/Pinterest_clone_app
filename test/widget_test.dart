@@ -1,0 +1,1 @@
+import 'package:flutter_test/flutter_test.dart'; import 'package:pinterest_clone_app/main.dart'; void main() { testWidgets('App launches without crashing', (WidgetTester tester) async { await tester.pumpWidget(const PinterestCloneApp()); // Basic sanity check expect(find.byType(PinterestCloneApp), findsOneWidget); }); }
